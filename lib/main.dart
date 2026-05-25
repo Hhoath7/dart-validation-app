@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'course_dashboard.dart';
 
 // --- MODELS & ENUMS ---
 // Requirements: Use enums for categorical data 
@@ -170,7 +171,7 @@ class _LoginScreenState extends State<LoginScreen> {
               ElevatedButton(
                 onPressed: () {
                   if (_loginFormKey.currentState!.validate()) {
-                    Navigator.pushReplacementNamed(context, '/dashboard'); // [cite: 31]
+                    Navigator.push(context, MaterialPageRoute(builder: (context) => CourseDashboard()));
                   }
                 },
                 child: const Text('LOGIN'),
